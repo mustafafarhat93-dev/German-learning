@@ -1,0 +1,6 @@
+{
+  "name": "Deutsch Pashto Academy",
+  "description": "Premium educational full-stack app teaching German (A1-B2 level) to native Pashto speakers with real-time AI tutoring, gamified achievements, Goethe/TELC preparation, and offline-mode simulation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
